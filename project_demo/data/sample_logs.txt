@@ -1,0 +1,5 @@
+[2024-01-15 10:23:45.123] INFO: GET /api/users [IP=192.168.1.1] [USER=admin] [ENDPOINT=/api/users] [STATUS=200] [RT=45ms]
+[2024-01-15 10:23:45.234] DEBUG: Processing request [IP=192.168.1.2] [USER=user1] [ENDPOINT=/api/products] [STATUS=200] [RT=120ms]
+[2024-01-15 10:23:45.345] INFO: POST /api/orders [IP=192.168.1.3] [USER=user2] [ENDPOINT=/api/orders] [STATUS=201] [RT=234ms]
+[2024-01-15 10:23:45.456] WARN: Slow query detected [IP=192.168.1.4] [USER=guest] [ENDPOINT=/api/search] [STATUS=200] [RT=567ms]
+[2024-01-15 10:23:45.567] ERROR: Failed login attempt [IP=192.168.1.5] [USER=admin] [ENDPOINT=/api/auth] [STATUS=401] [RT=50ms]

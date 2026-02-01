@@ -1,0 +1,22 @@
+generator:
+  base_rate: 100  # logs per second
+  anomaly_injection_after: 30  # seconds
+  anomaly_duration: 5  # seconds
+
+processing:
+  window_size: 1  # seconds
+  batch_size: 100  # logs per batch
+  metrics_window: 100  # number of recent windows to use for metrics (0 = all windows)
+
+model:
+  contamination: 0.1  # expected anomaly rate (balanced precision/recall)
+  n_estimators: 100
+  baseline_threshold: 0.3  # error_rate threshold for baseline comparison
+
+dashboard:
+  refresh_interval: 1  # seconds
+  metrics_file: outputs/metrics.json
+
+stress_test:
+  load_levels: [1000, 5000, 10000]  # logs per second (best-effort)
+  duration_per_level: 30  # seconds
